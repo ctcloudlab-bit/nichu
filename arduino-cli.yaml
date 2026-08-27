@@ -1,0 +1,9 @@
+board_manager:
+    additional_urls:
+        - https://espressif.github.io/arduino-esp32/package_esp32_dev_index.json
+directories:
+    builtin:
+        libraries: C:\Users\lab1\AppData\Local\Arduino15\libraries
+    data: c:\Users\lab1\AppData\Local\Arduino15
+    user: c:\Users\lab1\Documents\Arduino
+locale: en
